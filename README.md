@@ -1,4 +1,4 @@
-# PRODIGY_ML_02
+# ML_02
 
 ### Customer Segmentation Project with K-means Clustering
 
